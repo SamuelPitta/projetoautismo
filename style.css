@@ -1,0 +1,394 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+.he{
+  height:350px;
+}
+.button {
+    padding: 10px 15px;
+    font-size: 10px;
+    cursor: pointer;
+    border-radius: 25px;
+    border: none;
+    background-color: #af0083;
+    color: white;
+}
+
+.btn-primary {
+    border: none;
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    width: 200px;
+   
+  
+}
+
+.button[type="submit"] {
+    padding: 10px 18px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+  
+  
+}
+
+.button[type="submit"]:hover,
+.btn-primary:hover,
+.button:hover {
+    opacity: 0.9;
+}
+
+
+
+/* Cabeçalho */
+header {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    top:-100px;
+  
+   
+  }
+#titulo{
+    margin-top: 90px;
+    font-size: 40px;
+    
+}
+#id{ 
+    width: 90%;
+  
+}
+
+  #subtitulo {
+
+   
+    margin-top: 25px;
+    font-size: 40px;
+    margin-top: -20px;
+  }
+#menino {
+    width: 180px;
+    height: auto;
+    margin-top: -170px;
+     margin-left:900px;
+    
+}
+/* Menu de navegação */
+nav {
+    background-color: #4682b4;
+    padding: 0.5rem;
+    text-align: center;
+   
+ 
+}
+.menu {
+    margin-top: -50px;
+   
+
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  
+    
+}
+
+nav a:hover {
+    text-decoration: underline;
+   
+}
+
+/* Conteúdo principal */
+main {
+    padding: 2rem;
+
+}
+
+.section {
+    margin-bottom: 2rem;
+   
+}
+
+
+.ps{
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    margin-top: -10px;
+}
+
+#caixa1{  color: #b60a9f;
+     width: 410px;       /* Largura */
+            height: 250px;      /* Altura igual à largura */
+            background-color: #3482db91; /* Cor azul de fundo */
+            margin-right:  2px;
+            font-size: 25px;
+}   
+.p1{
+    font-size: 30px;
+    color: #f7f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -10px;
+  
+}
+h1c{
+     color: #b60a9f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     font-size: 30px;
+}
+
+
+p2{
+    font-size: 25px;
+    color: #f7f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1ca{
+        color: #b60a9f;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        margin-left: 20px;
+        margin-top: -10px;
+}
+
+#caixa2{
+     width: 410px;      
+            height: 250px;      
+            background-color: #3482db91; 
+           color: #b60a9f;
+             margin-top: -250px;
+               margin-left: 410px;
+                font-size: 23px;
+                left:2px ;
+}
+
+
+#caixa3{
+     width: 410px;     
+            height: 250px;     
+            background-color: #3482db91;
+           color: #b60a9f;
+             margin-top: -250px;
+               margin-left: 820px;
+               font-size: 25px;
+               left:3px ;
+
+}              
+h1cai{
+        color: #b60a9f;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        margin-left: 20px;
+        margin-top: -10px;
+}
+.card-title{
+color: #d5d8d2;
+}
+p3{
+    font-size: 25px;
+    color: #f7f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-section {
+    position: relative;
+}
+
+.alto {
+    position: relative;
+   width: 100%;
+    max-width: 900px;
+    height: 420px;
+    margin: 0 auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.input-grup {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: min(90%, 700px);
+    max-width: 700px;
+    z-index: 1000;
+  
+}
+
+.form-control {
+    flex: 1 1 220px;
+    width: 300px;
+    padding: 10px;
+   border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: 0;
+    margin-top: 50px;
+}
+
+#searchBtn {
+    padding: 10px 18px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top:55px;
+    width: 80px;
+    height: 40px;
+      position: relative;
+  left: -7px;
+}
+
+.video-responsive{width: 400px; 
+  height: auto;
+
+}
+.alto {
+    width: 100%;
+    max-width: 900px;
+    height: 420px;
+    margin: 0 auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#map {
+    width:100%
+    height: 100%;
+    min-height: 600px;
+}
+
+footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
+
+/* Estilos para celulares */
+@media (max-width: 600px) {
+  /* Ajusta o body para tirar margens negativas e padding */
+  body {
+    margin-top: 0;
+    padding: 10px;
+  }
+
+  /* Cabeçalho com padding menor */
+  header {
+    padding: 20px;
+  }
+
+  /* Títulos menores para caber na tela */
+  #titulo, #subtitulo {
+    font-size: 24px;
+    margin-top: 10px;
+  }
+
+  /* Imagem do menino fica centralizada e menor */
+  #menino {
+    margin-left: 0;
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+  }
+
+  /* Menu com flexbox para ficar em coluna */
+  nav {
+    padding: 0;
+  }
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  /* Caixa1, Caixa2, Caixa3: ficam em coluna, largura 100% */
+  #caixa1, #caixa2, #caixa3 {
+    width: 100%;
+    height: auto; /* altura automática para não cortar conteúdo */
+    margin: 10px 0;
+    margin-left: 0;
+    margin-top: 0;
+  }
+
+  /* Ajusta os textos para centralizar */
+  p1, p2, p3, h1c, h1ca, h1cai {
+    font-size: 18px;
+    text-align: center;
+    display: block;
+    margin: 0 auto 10px auto;
+  }
+
+  /* Formulário centralizado e com largura total */
+  .input-grup {
+    position: absolute;
+    max-width: 90%;
+    margin:0;
+    z-index: 10;
+    top: 20%;
+transform: translate(-50%, 40%);
+    right:50%;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;          
+    align-items: center;
+    
+  }
+  .form-control {
+    width: 100%;
+    margin: 5px 0;
+    flex: 1;
+  }
+  #searchBtn {
+   flex: 0 0 auto;
+    margin-top: 5px;
+    width: 80px;
+    padding: 10px 15px;
+  }
+
+  /* Mapas e containers ficam com largura total */
+  .map1, #map, .alto {
+    width: 100%;
+    height: 320px;
+    margin: 10px 0;
+    position: relative;
+     z-index:1;
+  }
+}

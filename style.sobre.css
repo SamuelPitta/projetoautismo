@@ -1,0 +1,23 @@
+
+body {
+    font-family: Verdana, Geneva, sans-serif;
+   font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+
+    /* Degradê suave azul → branco */
+    background: linear-gradient(to right, #f0f8ff, #e6e6fa);
+}
+.div{
+    display: block;
+    justify-content: center;
+    align-items: center;
+  margin: 0 auto;
+}
+
+
+
+
+
